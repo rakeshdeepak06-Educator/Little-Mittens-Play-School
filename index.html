@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Mittens Play School, Madhurawada, Visakhapatnam</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- EDITING GUIDE
+     Text: change the words between the tags.
+     Photos: put a file in the images folder, then change src="..." and alt="...".
+     Links: change href="...". Phone numbers also appear in the footer section.
+     Lines marked CONFIRM are sample details. Check them before publishing. -->
+
+<header class="top">
+  <a class="brand" href="#home">Little Mittens <small>Play School</small></a>
+  <nav aria-label="Main">
+    <a href="#about">About</a><a href="#programmes">Programmes</a><a href="#day">Our day</a>
+    <a href="#gallery">Gallery</a><a href="#enquiry">Admissions</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- 1. WELCOME BANNER -->
+<section id="home" class="hero">
+  <div>
+    <h1>Little Mittens Play School</h1>
+    <p class="motto">Choose to Shine</p>
+    <p>Admissions are open for Play Group, Nursery, LKG, UKG and Day Care in Madhurawada, Visakhapatnam.</p>
+    <a class="button" href="#enquiry">Book a visit</a>
+  </div>
+  <img src="images/celebration-group.jpg" alt="Children in fancy dress with two staff members at the Independence Day celebration">
+</section>
+
+<!-- 2. ABOUT (school biography: edit these paragraphs) -->
+<section id="about">
+  <h2>About our school</h2>
+  <p>Little Mittens is a play school in Ayodhya Nagar, Madhurawada. We offer a clean, colourful and safe place where young children are looked after by trained, caring staff.</p>
+  <h3>How we teach</h3>
+  <p>Our learning is activity-based. Children learn by doing, through play, storytelling, rhymes and craft. Festivals and events give them a chance to dress up, take part and grow in confidence.</p>
+</section>
+
+<!-- 3. PROGRAMMES. CONFIRM all age ranges. -->
+<section id="programmes">
+  <h2>Programmes by age</h2>
+  <table>
+    <thead><tr><th>Programme</th><th>Age</th><th>Focus</th></tr></thead>
+    <tbody>
+      <tr><th>Play Group</th><td>2 to 3 years</td><td>Settling in, play, movement and first words</td></tr>
+      <tr><th>Nursery</th><td>3 to 4 years</td><td>Rhymes, colours, shapes and sharing</td></tr>
+      <tr><th>LKG</th><td>4 to 5 years</td><td>Letters, numbers and speaking with confidence</td></tr>
+      <tr><th>UKG</th><td>5 to 6 years</td><td>Early reading, writing and school readiness</td></tr>
+      <tr><th>Day Care</th><td>Ask us</td><td>Supervised care, rest and play</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 4. TYPICAL DAY. CONFIRM all times and activities. -->
+<section id="day">
+  <h2>A typical day</h2>
+  <p class="note">This is a sample routine. Timings vary by programme.</p>
+  <ol class="day">
+    <li><time>9:00</time> Welcome and free play</li>
+    <li><time>9:30</time> Circle time and rhymes</li>
+    <li><time>10:00</time> Activity-based learning</li>
+    <li><time>10:45</time> Hand washing and snack</li>
+    <li><time>11:15</time> Outdoor or active play</li>
+    <li><time>11:45</time> Story or craft time</li>
+    <li><time>12:30</time> Home time</li>
+  </ol>
+</section>
+
+<!-- 5. SAFETY. Add only practices you actually follow. -->
+<section id="safety">
+  <h2>Safety, hygiene and care</h2>
+  <ul class="cols">
+    <li><h3>Clean surroundings</h3>We keep a clean and hygienic environment for the children.</li>
+    <li><h3>Safe play</h3>Our play area is colourful and designed with safety in mind.</li>
+    <li><h3>Caring staff</h3>Trained staff look after children with patience and attention.</li>
+  </ul>
+  <p>Please tell us about any allergy, medicine or health need before your child starts, and who is allowed to collect them.</p>
+</section>
+
+<!-- 6. GALLERY AND FACILITIES. Use children's photos only with parents' written consent. -->
+<section id="gallery">
+  <h2>Gallery and facilities</h2>
+  <div class="gallery">
+    <figure><img src="images/fancy-dress.jpg" loading="lazy" alt="Six children in costumes holding Indian flags"><figcaption>Independence Day fancy dress</figcaption></figure>
+    <figure><img src="images/classroom.jpg" loading="lazy" alt="Children seated around a yellow table with a cake, with two adults standing"><figcaption>Together in the classroom</figcaption></figure>
+    <figure><img src="images/room-concept.jpg" loading="lazy" alt="Illustrative classroom with low tables, toy shelves and alphabet wall"><figcaption>Classroom design concept (illustrative image)</figcaption></figure>
+  </div>
+</section>
+
+<!-- 7. PARENTS' QUESTIONS: copy a <details> block to add more. -->
+<section id="questions">
+  <h2>Parents’ questions</h2>
+  <details><summary>Which programmes are open for admission?</summary><p>Play Group, Nursery, LKG, UKG and Day Care.</p></details>
+  <details><summary>Can we visit before enrolling?</summary><p>Yes. Call, message us on WhatsApp or use the enquiry box below to arrange a time.</p></details>
+  <details><summary>What are the fees?</summary><p>Please contact us for the current fees for your child’s programme.</p></details>
+  <details><summary>What should my child bring?</summary><p>We will share the list when you enrol.</p></details>
+</section>
+
+<!-- 8. ENQUIRY: opens WhatsApp with the message. To change the number, edit action (91 + number). -->
+<section id="enquiry">
+  <h2>Admissions enquiry</h2>
+  <p>Fill in the blanks, then send it to us on WhatsApp. You can also <a href="mailto:littlemittens2025@gmail.com?subject=Admission%20enquiry">email us</a>.</p>
+  <form action="https://wa.me/916305439427" method="get" target="_blank">
+    <label for="msg">Your message</label>
+    <textarea id="msg" name="text" rows="7" required>Hello, I would like to book a visit.
+Parent's name: 
+Child's age: 
+Programme: 
+Preferred day and time: </textarea>
+    <button class="button" type="submit">Send on WhatsApp</button>
+  </form>
+</section>
+
+<!-- 9. CONTACT. CONFIRM opening days and timings. -->
+<section id="contact">
+  <h2>Visit us</h2>
+  <div class="contact">
+    <div>
+      <address>Door no. 27-10/2, near Sakshi Paper Building, near Sri Paradesamma Temple, Ayodhya Nagar, Madhurawada, Visakhapatnam 530048</address>
+      <p>Phone: <a href="tel:+916305439427">63054 39427</a>, <a href="tel:+919700472525">97004 72525</a><br>
+      Email: <a href="mailto:littlemittens2025@gmail.com">littlemittens2025@gmail.com</a></p>
+      <p><strong>Timings (please call to confirm)</strong><br>Monday to Saturday, 9:00 am to 12:30 pm<br>Day Care: ask us</p>
+    </div>
+    <!-- MAP: for an exact pin, use Google Maps > Share > Embed a map, and paste its src here. -->
+    <iframe title="Map of the school area" loading="lazy" src="https://maps.google.com/maps?q=Ayodhya+Nagar,+Madhurawada,+Visakhapatnam+530048&amp;z=15&amp;output=embed"></iframe>
+  </div>
+</section>
+</main>
+<footer>© 2026 Little Mittens Play School</footer>
+</body>
+</html>
